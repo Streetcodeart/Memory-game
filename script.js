@@ -47,7 +47,7 @@
       ),
     );
     state = "reveal";
-    guesses = 5;
+    guesses = 6;
     startBtn.disabled = true;
     setAll(true);
     var left = Math.round(REVEAL_MS / 1000);
